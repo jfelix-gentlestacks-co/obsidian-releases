@@ -18751,5 +18751,12 @@
     "author": "Jeff Szuc",
     "description": "Display your entire life in weeks, with weekly notes integration.",
     "repo": "szuc/obsidian-life-in-weeks-calendar"
-  }
+  },
+  {
+    "id": "simple-webhook",
+    "name": "Simple Webhook",
+    "author": "Jérôme Félix",
+    "description": "Trigger HTTP webhooks from Obsidian for n8n, Make, Zapier, Azure Functions, or any REST endpoint.",
+    "repo": "jfelix-gentlestacks-co/simple-webhook"
+  }  
 ]
